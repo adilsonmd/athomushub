@@ -1,0 +1,32 @@
+# Dependências e build
+node_modules/
+dist/
+.vite/
+
+# Variáveis de ambiente (o .env.example pode ir, sem valores reais)
+.env
+.env.*
+!.env.example
+
+# Chaves, certificados e credenciais
+*.pem
+*.key
+*.ppk
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+ssh_*
+.npmrc
+credentials*.json
+secrets*
+
+# Logs
+*.log
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
