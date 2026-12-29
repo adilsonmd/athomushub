@@ -69,4 +69,39 @@ export const projects = [
       },
     ],
   },
+  {
+    id: 'storybook',
+    name: 'StoryBook',
+    summary:
+      'Um arquivo de histórias em grafo: registro acontecimentos, personagens e locais e vejo como tudo se conecta.',
+    stack: ['JavaScript', 'Node.js', 'SQLite', 'HTML5 Canvas', 'Docker'],
+    image: {
+      src: '/projetos/storybook.webp',
+      alt: 'Grafo de uma história no StoryBook, com o personagem Harry Potter selecionado e suas conexões listadas ao lado',
+      width: 1920,
+      height: 993,
+    },
+    url: 'https://storybook.athomushub.com.br',
+    code: [{ label: 'Ver código', href: 'https://github.com/adilsonmd/storybook' }],
+    details: [
+      {
+        title: 'O que faz',
+        items: [
+          'Mostra a história em um grafo interativo, com zoom, filtros e nós que podem ser arrastados',
+          'Ordena os acontecimentos em uma linha do tempo',
+          'Reúne personagens, locais e acontecimentos em um catálogo com busca',
+          'Importa e exporta cada história em JSON, em um formato legível por pessoas e por IAs',
+        ],
+      },
+      {
+        title: 'Como foi construído',
+        items: [
+          'Servidor e API REST em Node.js, sem dependências externas',
+          'Dados em SQLite, espelhados em arquivos JSON',
+          'Motor do grafo próprio, desenhado em HTML5 Canvas',
+          'Contêiner Docker enxuto, com memória limitada para caber em um servidor pequeno',
+        ],
+      },
+    ],
+  },
 ]
