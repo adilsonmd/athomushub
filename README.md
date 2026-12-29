@@ -15,3 +15,12 @@ npm run build    # gera o site estático em dist/
 2. Adicione um item em `projects`, no arquivo `src/content.js`. `url`, `code`, `note` e `details` são opcionais.
 
 Os textos do perfil e os contatos ficam no mesmo arquivo.
+
+## Publicar
+
+No servidor, com o serviço `hub` no `docker-compose.yml` apontando para esta pasta (`build: context: ./hub`):
+
+```sh
+git pull --ff-only
+cd .. && docker compose up -d --build hub
+```

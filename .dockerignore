@@ -1,0 +1,14 @@
+.git
+.gitignore
+.claude
+node_modules
+dist
+Dockerfile
+.dockerignore
+README.md
+.env
+.env.*
+*.pem
+*.key
+ssh_*
+*.log
