@@ -76,12 +76,13 @@ export const projects = [
       'Um arquivo de histórias em grafo: registro acontecimentos, personagens e locais e vejo como tudo se conecta.',
     stack: ['JavaScript', 'Node.js', 'SQLite', 'HTML5 Canvas', 'Docker'],
     image: {
-      src: '/projetos/storybook.webp',
-      alt: 'Grafo de uma história no StoryBook, com o personagem Harry Potter selecionado e suas conexões listadas ao lado',
-      width: 1920,
-      height: 993,
+      src: '/projetos/storybook-biblioteca.webp',
+      alt: 'Biblioteca do StoryBook, com dois volumes e a contagem de acontecimentos, personagens, locais e conexões de cada um',
+      width: 1090,
+      height: 837,
     },
     url: 'https://storybook.athomushub.com.br',
+    note: 'O acesso ao sistema exige login.',
     code: [{ label: 'Ver código', href: 'https://github.com/adilsonmd/storybook' }],
     details: [
       {
